@@ -1,0 +1,18 @@
+name: reminder_app
+description: Repeating reminder notifications (Water, Tablet, Lunch, Work, Home) using pure native Android AlarmManager + NotificationManager. No third-party notification packages.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
